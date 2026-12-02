@@ -1,0 +1,16 @@
+# Bo qua file bien dich C
+*.exe
+*.o
+*.out
+
+# Bo qua thu vien ben thu 3 (nguoi dung tu clone/tai theo README)
+ascon-c/
+stb/
+
+# Bo qua cau hinh ca nhan VS Code & file rac Vivado (Giai doan 2)
+.vscode/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log

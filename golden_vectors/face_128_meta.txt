@@ -1,0 +1,12 @@
+IMAGE_NAME            = face_128_gray.png
+WIDTH                 = 128
+HEIGHT                = 128
+CHANNELS              = 1
+AD_STRING             = SLOCK01|FRAME=0001|W=128|H=128|CH=1
+AD_BYTES              = 35
+AD_HEX_LINES          = 3
+AD_LAST_VALID_BYTES   = 3
+DATA_BYTES            = 16384
+DATA_HEX_LINES        = 1024
+DATA_LAST_VALID_BYTES = 16
+SELF_CHECK_DECRYPT    = PASS (0 diff bytes)

@@ -1,0 +1,12 @@
+IMAGE_NAME            = mini_test_5x5.png
+WIDTH                 = 5
+HEIGHT                = 5
+CHANNELS              = 1
+AD_STRING             = SLOCK01|FRAME=0005|W=5|H=5|CH=1
+AD_BYTES              = 31
+AD_HEX_LINES          = 2
+AD_LAST_VALID_BYTES   = 15
+DATA_BYTES            = 25
+DATA_HEX_LINES        = 2
+DATA_LAST_VALID_BYTES = 9
+SELF_CHECK_DECRYPT    = PASS (0 diff bytes)
